@@ -1,0 +1,10 @@
+target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.class
+.DS_Store
+Thumbs.db
+src/main/webapp/WEB-INF/lib/

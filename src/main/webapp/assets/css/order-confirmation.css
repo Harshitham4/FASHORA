@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+}
+
+body{
+    background:#f7f7f7;
+    font-family:'Jost',sans-serif;
+    color:#123d2f;
+}
+
+.confirmation-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:24px;
+}
+
+.confirmation-card{
+    width:760px;
+    background:#ffffff;
+    border-radius:6px;
+    padding:30px 34px;
+}
+
+.success-icon{
+    width:96px;
+    height:54px;
+    background:#124f3e;
+    color:#ffffff;
+    border-radius:50%;
+    margin:0 auto 16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:38px;
+    font-weight:800;
+}
+
+.confirmation-card h1{
+    text-align:center;
+    color:#124f3e;
+    font-size:36px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    font-size:15px;
+    margin-bottom:22px;
+}
+
+.details-box{
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    overflow:hidden;
+    margin-bottom:22px;
+}
+
+.detail-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 24px;
+    border-bottom:1px solid #eeeeee;
+    font-size:15px;
+}
+
+.detail-row:last-child{
+    border-bottom:none;
+}
+
+.detail-row span{
+    color:#333;
+    font-weight:600;
+}
+
+.detail-row strong{
+    color:#111;
+    font-weight:800;
+}
+
+.status{
+    color:#0b8f32 !important;
+}
+
+.total-row{
+    font-size:18px;
+    font-weight:800;
+}
+
+.delivery-box{
+    background:#f3f3f3;
+    border-radius:8px;
+    padding:18px 24px;
+    margin-bottom:22px;
+}
+
+.delivery-box h2{
+    color:#124f3e;
+    font-size:20px;
+    font-weight:800;
+    margin-bottom:8px;
+}
+
+.delivery-box p{
+    color:#333;
+    font-size:14px;
+    line-height:1.4;
+}
+
+.orders-btn{
+    display:block;
+    width:100%;
+    height:42px;
+    background:#124f3e;
+    color:#ffffff;
+    border-radius:6px;
+    text-align:center;
+    line-height:42px;
+    font-size:16px;
+    font-weight:800;
+}

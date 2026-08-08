@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+}
+
+html,
+body{
+    height:100%;
+    overflow:hidden;
+}
+
+body{
+    background:#f7f7f7;
+    color:#111;
+    font-family:'Jost',sans-serif;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER SAME AS HOME */
+
+.site-header{
+    height:90px;
+    background:#10251b;
+    padding:16px 6%;
+    display:grid;
+    grid-template-columns:240px 1fr auto;
+    align-items:center;
+    gap:34px;
+    border-bottom:3px solid #2d2935;
+}
+
+.logo{
+    font-size:62px;
+    font-weight:700;
+    color:#f5f0e8;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.category-text{
+    display:flex;
+    justify-content:center;
+    gap:24px;
+}
+
+.category-text span{
+    color:#ffffff;
+    font-size:15px;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    gap:22px;
+}
+
+.nav-links a{
+    color:#f5e8d5;
+    font-size:15px;
+    font-weight:500;
+}
+
+/* CHECKOUT PAGE */
+
+.checkout-page{
+    flex:1;
+    width:100%;
+    max-width:1320px;
+    margin:0 auto;
+    padding:28px 28px 24px;
+}
+
+.checkout-page h1{
+    font-size:48px;
+    font-weight:800;
+    margin-bottom:22px;
+}
+
+.checkout-layout{
+    display:grid;
+    grid-template-columns:minmax(0, 1fr) 370px;
+    gap:34px;
+    align-items:start;
+}
+
+/* LEFT CARD */
+
+.checkout-card{
+    background:#ffffff;
+    border-radius:26px;
+    padding:30px;
+    box-shadow:0 14px 35px rgba(0,0,0,0.08);
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    font-size:14px;
+    font-weight:800;
+    color:#123d2f;
+    margin-bottom:8px;
+}
+
+.form-group textarea{
+    width:100%;
+    height:100px;
+    border:1px solid #d8d8d8;
+    border-radius:10px;
+    padding:14px;
+    resize:none;
+    outline:none;
+    font-size:14px;
+    font-family:'Jost',sans-serif;
+    background:white;
+    color:#111;
+}
+
+.form-group input[type="text"]{
+    width:100%;
+    height:44px;
+    border:1px solid #d8d8d8;
+    border-radius:10px;
+    padding:0 14px;
+    outline:none;
+    font-size:14px;
+    font-family:'Jost',sans-serif;
+    background:white;
+    color:#111;
+}
+
+.payment-options{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.payment-card{
+    height:72px;
+    border:1px solid #d8d8d8;
+    border-radius:14px;
+    background:white;
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.payment-card span{
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+
+    font-size:18px;
+    font-weight:700;
+    color:#111;
+}
+
+.payment-card input[type="radio"]{
+    width:18px;
+    height:18px;
+    accent-color:#1f5546;
+    cursor:pointer;
+}
+
+.place-order-btn{
+    width:100%;
+    height:48px;
+    border:none;
+    border-radius:8px;
+    background:#1f5546;
+    color:#ffffff;
+    font-size:15px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+/* ORDER SUMMARY */
+
+.order-summary{
+    background:#ffffff;
+    border-radius:26px;
+    padding:30px;
+    box-shadow:0 14px 35px rgba(0,0,0,0.08);
+}
+
+.order-summary h2{
+    font-size:32px;
+    font-weight:800;
+    margin-bottom:26px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:22px;
+    color:#333;
+    margin-bottom:20px;
+}
+
+.summary-line{
+    height:2px;
+    background:#dddddd;
+    margin:26px 0;
+}
+
+.summary-total{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:30px;
+    font-weight:800;
+}
+
+/* FOOTER SAME AS HOME */
+
+.footer{
+    height:66px;
+    background:#090909;
+    color:#f5f0e8;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    line-height:1.1;
+}
+
+.footer h3{
+    font-size:18px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.footer p{
+    font-size:11px;
+    color:#d7cdc0;
+}
